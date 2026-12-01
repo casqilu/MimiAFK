@@ -1,0 +1,181 @@
+# =========================================================================
+# MimiAFK Shop Configuration
+# =========================================================================
+# Here you can configure the Void Shop GUI.
+# 
+# ** Custom Heads (Textures) **
+# You can use custom base64 textures for any item if you set:
+# material: PLAYER_HEAD
+# texture: <base64 string or minecraft-heads.com url>
+#
+# ** Item Configuration Options **
+# - price: Amount of voids required to purchase.
+# - single-purchase: (true/false) If true, players can only buy it once.
+# - custom-model-data: (integer) Use custom models from your resourcepack.
+# - commands: List of console commands to execute when purchased. Use <player>.
+#
+title: '&0Voids Store'
+size: 54
+
+# Background items to fill empty spaces
+background:
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0'
+  lore: []
+  slots: [0,1,2,3,4,5,6,7,8,9,17,18,26,27,35,36,44,45,46,47,48,49,50,51,52,53]
+
+items:
+  diamond:
+    slot: 20
+    material: DIAMOND
+    name: '&#67E8F9&lGlacial Diamond'
+    lore:
+    - '&8ɪɴғᴏʀᴍᴀᴛɪᴏɴ'
+    - ''
+    - '&8 ● &7A bright crystal forged'
+    - '&8 ● &7in the depths of the void.'
+    - ''
+    - '&#C4B4FFᴄᴏsᴛ: &f10 Voids'
+    - ''
+    - '&e⊳ &nClick to purchase!'
+    price: 10 # This will be the total amount that will be charged to the player.
+    commands:
+    - 'give <player> diamond 1'
+    custom-model-data: 0 
+    single-purchase: false # This is mainly so that the player can buy a specific item only once.
+
+  diamonds10:
+    slot: 21
+    material: DIAMOND_BLOCK
+    name: '&#67E8F9&lCrystal Cache x10'
+    lore:
+    - '&8ɪɴғᴏʀᴍᴀᴛɪᴏɴ'
+    - ''
+    - '&8 ● &7Contains a bundle of'
+    - '&8 ● &710 valuable diamonds.'
+    - ''
+    - '&#C4B4FFᴄᴏsᴛ: &f80 Voids'
+    - ''
+    - '&e⊳ &nClick to purchase!'
+    price: 80
+    commands:
+    - 'give <player> diamond 10'
+    custom-model-data: 0
+    single-purchase: false
+
+  temp_permission:
+    slot: 22
+    material: FEATHER
+    name: '&#F9A8D4&lSky Access Pass'
+    lore:
+    - '&8ɪɴғᴏʀᴍᴀᴛɪᴏɴ'
+    - ''
+    - '&8 ● &7Grants temporary'
+    - '&8 ● &7flight access.'
+    - ''
+    - '&#C4B4FFᴄᴏsᴛ: &f200 Voids'
+    - '&#D8F999ᴅᴜʀᴀᴛɪᴏɴ: &f7 Days'
+    - ''
+    - '&e⊳ &nClick to purchase!'
+    price: 200
+    commands:
+    - 'lp user <player> permission settemp essentials.fly true 7d'
+    custom-model-data: 0
+    single-purchase: false
+
+  netherite:
+    slot: 23
+    material: NETHERITE_INGOT
+    name: '&#C084FC&lNether Star Alloy'
+    lore:
+    - '&8ɪɴғᴏʀᴍᴀᴛɪᴏɴ'
+    - ''
+    - '&8 ● &7A premium ingot infused'
+    - '&8 ● &7with void energy.'
+    - ''
+    - '&#C4B4FFᴄᴏsᴛ: &f200 Voids'
+    - ''
+    - '&e⊳ &nClick to purchase!'
+    price: 200
+    commands:
+    - 'give <player> netherite_ingot 1'
+    custom-model-data: 0
+    single-purchase: false
+
+  starter_kit:
+    slot: 24
+    material: CHEST
+    name: '&#FBBF24&lStarter Kit'
+    lore:
+    - '&8ɪɴғᴏʀᴍᴀᴛɪᴏɴ'
+    - ''
+    - '&8 ● &7Receive a starter'
+    - '&8 ● &7kit full of supplies.'
+    - ''
+    - '&#C4B4FFᴄᴏsᴛ: &f120 Voids'
+    - ''
+    - '&e⊳ &nClick to purchase!'
+    price: 120
+    commands:
+    - 'kit starter <player>'
+    custom-model-data: 0
+    single-purchase: false
+
+  moneyforvoids:
+    slot: 30
+    material: PLAYER_HEAD
+    texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzA2MDNjZjliYTNmN2Q3MTQyMGE0ODI4NDE3NGQ5ZTBlM2FmMTVlN2JiYzk5MjIyNWM0MjRjODgwM2ZmZjk5MiJ9fX0=
+    name: '&#22D3EE&lVoid Exchange'
+    lore:
+    - '&8ɪɴғᴏʀᴍᴀᴛɪᴏɴ'
+    - ''
+    - '&8 ● &7Exchange your'
+    - '&8 ● &7Voids for money.'
+    - ''
+    - '&#C4B4FFᴄᴏsᴛ: &f150 Voids'
+    - ''
+    - '&e⊳ &nClick to purchase!'
+    price: 150
+    commands:
+    - 'eco give %player% 150'
+    custom-model-data: 0
+    single-purchase: false
+
+  xp10:
+    slot: 31
+    material: EXPERIENCE_BOTTLE
+    name: '&#4ADE80&lKnowledge Burst'
+    lore:
+    - '&8ɪɴғᴏʀᴍᴀᴛɪᴏɴ'
+    - ''
+    - '&8 ● &7Receive'
+    - '&8 ● &710 experience levels.'
+    - ''
+    - '&#C4B4FFᴄᴏsᴛ: &f30 Voids'
+    - ''
+    - '&e⊳ &nClick to purchase!'
+    price: 30
+    commands:
+    - 'xp give <player> 10'
+    custom-model-data: 0
+    single-purchase: false
+
+  vip_rank:
+    slot: 32
+    material: NETHER_STAR
+    name: '&#F5D0FE&lVIP Nebula Rank'
+    lore:
+    - '&8ɪɴғᴏʀᴍᴀᴛɪᴏɴ'
+    - ''
+    - '&8 ● &7Unlock the VIP'
+    - '&8 ● &7rank temporarily.'
+    - ''
+    - '&#C4B4FFᴄᴏsᴛ: &f350 Voids'
+    - '&#D8F999ᴅᴜʀᴀᴛɪᴏɴ: &f30 Days'
+    - ''
+    - '&e⊳ &nClick to purchase!'
+    price: 350
+    commands:
+    - 'lp user <player> parent addtemp vip 30d'
+    custom-model-data: 0
+    single-purchase: false

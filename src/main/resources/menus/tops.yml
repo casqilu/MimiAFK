@@ -1,0 +1,99 @@
+# =========================================================================
+# MimiAFK Tops Menu Configuration
+# =========================================================================
+# Here you can configure the Tops menu GUI.
+#
+# ** Custom Heads (Textures) **
+# You can use custom base64 textures for any item if you set:
+# material: PLAYER_HEAD
+# texture: <base64 string or minecraft-heads.com url>
+#
+title: '&0Tops | <category>'
+size: 45
+
+# Background items to fill empty spaces
+background:
+  material: BLACK_STAINED_GLASS_PANE
+  name: '&0'
+  lore: []
+  slots: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44]
+
+# Categories that the player can click to switch leaderboards
+categories:
+  voids:
+    slot: 11
+    label: 'Voids'
+    material: PURPLE_BANNER
+    name-active: '&#C4B4FF&lVoid Top'
+    lore-active:
+    - '&8ɪɴғᴏʀᴍᴀᴛɪᴏɴ'
+    - ''
+    - '&8 ● &7Here you can see the players with the'
+    - '&8 ● &7most voids on the entire server'
+    - ''
+    - '&a⊳ &n&lSELECTED!'
+    name-inactive: '&#C4B4FF&lVoid Top'
+    lore-inactive:
+    - '&8ɪɴғᴏʀᴍᴀᴛɪᴏɴ'
+    - ''
+    - '&8 ● &7Here you can see the players with the'
+    - '&8 ● &7most voids on the entire server'
+    - ''
+    - '&e⊳ &nClick here to view!'
+  time:
+    slot: 15
+    label: 'AFK Time'
+    material: LIME_BANNER
+    name-active: '&#D8F999&lAFK Time Top'
+    lore-active:
+    - '&8ɪɴғᴏʀᴍᴀᴛɪᴏɴ'
+    - ''
+    - '&8 ● &7Here you will see the players'
+    - '&8 ● &7who have been AFK the most.'
+    - ''
+    - '&a⊳ &n&lSELECTED!'
+    name-inactive: '&#D8F999&lAFK Time Top'
+    lore-inactive:
+    - '&8ɪɴғᴏʀᴍᴀᴛɪᴏɴ'
+    - ''
+    - '&8 ● &7Here you will see the players'
+    - '&8 ● &7who have been AFK the most.'
+    - ''
+    - '&e⊳ &nClick here to view!'
+
+entries:
+  slots: [20,21,22,23,24,29,30,31,32,33]
+  name: '&f#<position> &d<player>'
+  lore:
+  - '&8ɪɴғᴏʀᴍᴀᴛɪᴏɴ'
+  - ''
+  - '&8 ● &7Look, this is one of the'
+  - '&8 ● &7best AFK players on the server!'
+  - ''
+  - '&#C4B4FFᴠᴏɪᴅs: &f<voids>'
+  - '&#D8F999ᴀғᴋ ᴛɪᴍᴇ: &f<time>'
+  - ''
+  - '&8⊳ Value: <value>'
+
+your-stats:
+  slot: 13
+  material: PLAYER_HEAD
+  name: '&#C4B4FF&lYour Stats'
+  lore:
+  - '&8ɪɴғᴏʀᴍᴀᴛɪᴏɴ'
+  - ''
+  - '&8 ● &#C4B4FFᴍʏ ᴠᴏɪᴅs: &f<voids>'
+  - '&8 ● &#D8F999ᴍʏ ᴀғᴋ ᴛɪᴍᴇ: &f<time>'
+  - ''
+  - '&8⊳ Void Position: <voids_position>'
+  - '&8⊳ AFK Time Position: <time_position>'
+
+empty-entry:
+  material: GRAY_STAINED_GLASS_PANE
+  name: '&7#<position> &fUnknown'
+  lore:
+  - '&8ɪɴғᴏʀᴍᴀᴛɪᴏɴ'
+  - ''
+  - '&8 ● &7Currently, no one'
+  - '&8 ● &7occupies this position.'
+  - ''

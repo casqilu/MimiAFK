@@ -1,0 +1,35 @@
+name: MimiAFK
+version: 1.1.7
+main: com.mimistudio.mimiafk.MimiAFK
+api-version: '1.21'
+folia-supported: true
+author: MimiStudio
+softdepend:
+  - PlaceholderAPI
+commands:
+  mimiafk:
+    description: Main MimiAFK command
+    usage: /mimiafk
+    aliases: [ma, mafk]
+permissions:
+  mimiafk.user:
+    description: Default user permission
+    default: true
+  mimiafk.admin:
+    description: Admin permission
+    default: op
+  mimiafk.bypass.iplimit:
+    description: Bypass the AFK zone IP limit
+    default: op
+  mimiafk.multiplier.default:
+    description: Default multiplier (1x)
+    default: true
+  mimiafk.multiplier.vip:
+    description: VIP multiplier (2.5x)
+    default: false
+  mimiafk.multiplier.mvp:
+    description: MVP multiplier (3.5x)
+    default: false
+  mimiafk.multiplier.staff:
+    description: Staff multiplier (5x)
+    default: false

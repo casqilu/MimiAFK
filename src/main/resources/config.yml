@@ -1,0 +1,102 @@
+# Command aliases (in addition to the built-in 'ma' and 'mafk' aliases in plugin.yml)
+command-aliases:
+  - ma
+  - mafk
+
+settings:
+  # Auto-save interval in seconds (0 to disable)
+  auto-save-interval: 300
+  # Maximum users with the same IP that can earn rewards in one AFK zone.
+  max-users-per-ip-per-afk-zone: 2 # Set to 0 to disable this limit.
+  # Enable update notifications in console and for operators on join
+  update-checker: true
+
+# Database Settings (Choose one: SQLite, YAML, MySQL, MariaDB)
+# For MySQL/MariaDB you will need to have the driver installed or use a plugin that provides it
+database:
+  # Type: SQLite (default and lightweight), YAML (flatfile), MySQL, MariaDB
+  type: SQLite
+
+  # MySQL/MariaDB settings (only if type is MySQL/MariaDB)
+  mysql:
+    host: localhost
+    port: 3306
+    database: mimiafk
+    username: root
+    password: ''
+    useSSL: false
+
+# Bossbar Settings
+bossbar:
+  enabled: true
+  title: '&d&lAFK Zone &8| &f{time}'
+  color: PINK
+  style: SOLID
+
+# Sound Settings
+sounds:
+  enabled: true
+  enter: ENTITY_PLAYER_LEVELUP
+  leave: ENTITY_ENDERMAN_TELEPORT
+  reward: ENTITY_PLAYER_LEVELUP
+  no-permission: ENTITY_BAT_TAKEOFF
+
+# Title and Subtitle Settings
+titles:
+  enabled: true
+  enter:
+    title: '&a&lAFK Zone!'
+    subtitle: '&fYou are now earning rewards!'
+    fade-in: 10
+    stay: 60
+    fade-out: 10
+  leave:
+    title: '&c&lLeft AFK Zone'
+    subtitle: '&fYou were there for {time_stayed}'
+    fade-in: 10
+    stay: 60
+    fade-out: 10
+  no-permission:
+    title: '&c&lNO PERMISSION'
+    subtitle: '&fYou do not have permission for this AFK zone'
+    fade-in: 5
+    stay: 35
+    fade-out: 5
+
+# Persistent title shown while the player is inside an AFK zone.
+afk-title:
+  enabled: true
+  title: '&c✦ &6&lYOU ARE AFK &c✦'
+  subtitle: '&eNext reward in: &d{time}'
+  # Wait before replacing the zone-entry title. 20 ticks = 1 second.
+  delay-ticks: 40
+  # Update frequency. Lower values make PlaceholderAPI animations smoother.
+  update-interval-ticks: 5
+  fade-in: 0
+  stay: 25
+  fade-out: 0
+
+# Persistent action bar shown while the player is inside an AFK zone.
+actionbar:
+  enabled: false
+  message: '&eNext reward in: &d{time}'
+  # Wait before sending the action bar. 20 ticks = 1 second.
+  delay-ticks: 0
+  # Update frequency. Lower values make PlaceholderAPI animations smoother.
+  update-interval-ticks: 5
+
+# Voids Multipliers (Permission: mimiafk.multiplier.<name>)
+multipliers:
+  default: 1.0
+  vip: 2.0
+  elite: 3.0
+  staff: 5.0
+
+# Wand Settings for Zone Creation
+wand:
+  material: GOLDEN_AXE
+  name: '&6&lAFK Zone Wand'
+  lore:
+  - '&7Left-click to select first corner'
+  - '&7Right-click to select second corner'
+  custom-model-data: 0
