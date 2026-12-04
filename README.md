@@ -2,8 +2,6 @@
 
 AFK zone plugin for Minecraft 1.21 - 26.3 servers (Paper, Purpur, Spigot, and Folia). Players standing inside configured AFK zones earn Voids and timed command rewards.
 
-SpigotMC: https://www.spigotmc.org/resources/mimiafk.137250/
-
 ## Features
 
 - Cuboid and cylinder AFK zones with particle previews when selecting bounds
